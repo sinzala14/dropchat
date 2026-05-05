@@ -1,0 +1,6 @@
+{
+  "name": "DropChat",
+  "description": "A collaborative document sharing and real-time chat platform for study groups. Features include category-based file sharing, student registration, and an IT Anatomy group chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
